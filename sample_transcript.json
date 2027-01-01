@@ -1,0 +1,6 @@
+[
+ {"speaker":"SPEAKER_1","start":0.0,"end":5.4,"text":"Welcome back to the show. Today we are talking about how small teams ship hardware without burning money."},
+ {"speaker":"SPEAKER_2","start":5.4,"end":11.8,"text":"Right, and the thing most people get wrong is they start with the enclosure instead of the parts list."},
+ {"speaker":"SPEAKER_1","start":11.8,"end":18.2,"text":"Exactly. If you fix every millimetre and every joint in a JSON file first, the modelling becomes boring, and boring is good."},
+ {"speaker":"SPEAKER_2","start":18.2,"end":24.0,"text":"And when the bench test fails, you know which part to blame, because the numbers were written down before the print."}
+]
